@@ -4,7 +4,7 @@
 KSA version info and update checker.
 """
 
-__version__ = "0.9.0"
+__version__ = "1.0.0-alpha.1"
 GITHUB_REPO = "Kabirhere/kick-stream-archiver"
 
 
