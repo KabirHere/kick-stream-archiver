@@ -6,6 +6,19 @@ A command-line tool for automatically archiving live streams from [Kick.com](htt
 
 ---
 
+## Preview
+
+![Live monitoring dashboard with backfill progress](docs/screenshots/dashboard.png)
+*Live monitoring dashboard with backfill progress*
+
+![Session coverage and gap report](docs/screenshots/info.png)
+*Session coverage and gap report*
+
+![Multi-session status overview](docs/screenshots/status.png)
+*Multi-session status overview*
+
+---
+
 ## Requirements
 
 - Python 3.10+
@@ -19,7 +32,7 @@ A command-line tool for automatically archiving live streams from [Kick.com](htt
 ## Installation
 
 ```bash
-git clone https://github.com/Kabirhere/kick-stream-archiver.git
+git clone https://github.com/KabirHere/kick-stream-archiver.git
 cd kick-stream-archiver
 pip install -r requirements.txt
 ```
@@ -30,7 +43,7 @@ pip install -r requirements.txt
 
 ```bash
 # Add a channel and start monitoring
-python3 ksa.py -a clavicular
+python3 ksa.py -a <username>
 python3 ksa.py
 ```
 
@@ -67,8 +80,8 @@ See [docs/commands.md](docs/commands.md) for the full command reference.
     "auto_merge": true,
     "backfill": true,
     "channels": [
-        "asmongold",
-        {"username": "clavicular", "priority": 1}
+        "streamer1",
+        {"username": "streamer2", "priority": 1}
     ]
 }
 ```
